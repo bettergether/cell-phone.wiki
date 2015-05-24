@@ -1,0 +1,5 @@
+Not long before, [Xiaomi mi4](http://www.kingsouq.com/xiaomi-mi-4-s103520.html) according to foreign media Sam Mobile, recently Samsung will release two new devices of Galaxy J after the Galaxy J1, also targeting the middle and the low-end market. So far, the Galaxy J5 has appeared on the GFXBench.
+
+It is known that the configurations of Galaxy J5 are the same as what has been exposed. It is equipped with Qualcomm Snapdragon 410 processor, applying a 5-inch (1280x720 resolution display) screen and built in with 1.5 GB ROM and 8GB RAM. The operation system is Android 5.0.2. And the image processor is Qualcomm Adreno 306.
+
+On current trends, except for releasing the [high-end device Samsung S6](http://aronaqdress.blog.com/2015/03/20/ramos-i10s-win8-version-large-screen-incoming-wave/), the company has paced up to the low-end market. As for the price, it is estimated that the J5 may be more experience than J1(priced at 7190 rupees in India, about 720 CNY), because the screen Galaxy applies is only 4.3 inches and the ROM is only 1 GB, and other hardware are also lower than Galaxy J5. 
