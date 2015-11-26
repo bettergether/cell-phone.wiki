@@ -1,0 +1,4 @@
+<p>A week ago we had a contest in which many participated and we already have the lucky one who will receive the phone from UMi.</p>
+<p><a href="http://www.kingsouq.com/huawei-p8lite-dhua00152.html"><img width="406" height="500" alt="Huawei P8 Lite" src="http://www.kingsouq.com/media/catalog/product/cache/1/small_image/9df78eab33525d08d6e5fb8d27136e95/d/h/dhua00151-6.jpg" /></a></p>
+<p>If you're the winner, congratulations!, contact us so we can ask for your details and give them to UMi, since the shipping they do it directly. For those who have participated, thank you and sorry, but we are sure that we will have more contests where you can try your luck.</p>
+<p>Respect to the prize, as stated, was a super UMi Iron Pro that you can enjoy thanks to all the security and power that has the phone. To read more please visit: http://blog48.de/2015/10/23/blackberry-has-published-for-the-first-time-an-official-video-of-the-android-slider-priv/</p>
